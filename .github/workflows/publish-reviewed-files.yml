@@ -1,0 +1,164 @@
+name: Publish reviewed files
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/publish-reviewed-files.yml'
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 1
+      - name: Verify archives and native files
+        shell: python
+        run: |
+          """Standard-library code embedded into the one-time publication workflow."""
+
+          import hashlib
+          import json
+          import os
+          import shutil
+          import stat
+          import subprocess
+          import tempfile
+          import unicodedata
+          import zipfile
+          from pathlib import Path
+
+          WORKFLOW = ".github/workflows/publish-reviewed-files.yml"
+          PART_DIR = "__publication_parts__"
+
+
+          def require(ok, message):
+              if not ok:
+                  raise ValueError(message)
+
+
+          def safe_path(name):
+              pieces = name.split("/")
+              require(name and all(p and p not in (".", "..") for p in pieces), "Invalid path")
+              require(not any(c in name for c in ("\\", ":")), "Invalid path separator")
+              require(not any(unicodedata.category(c).startswith("C") for c in name), "Invalid character")
+              parts = [unicodedata.normalize("NFKC", p).casefold() for p in pieces]
+              require(not any(p.endswith((".", " ")) or p in (".git", "git~1") for p in parts),
+                      "Git administration or ambiguous path")
+              require(not any(p == ".github" and q == "workflows" for p, q in zip(parts, parts[1:])),
+                      "A payload cannot install a workflow")
+              return "/".join(parts)
+
+
+          def file_hash(path):
+              h = hashlib.sha256()
+              with path.open("rb") as stream:
+                  for chunk in iter(lambda: stream.read(1 << 20), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+
+          def tree_hash(tree):
+              data = json.dumps(tree, sort_keys=True, ensure_ascii=True, separators=(",", ":")).encode()
+              return hashlib.sha256(data).hexdigest()
+
+
+          def git(*args, data=None):
+              return subprocess.run(["git", "-c", "core.hooksPath=/dev/null", *args],
+                                    input=data, stdout=subprocess.PIPE, check=True).stdout
+
+
+          def restore(config):
+              archives, chunks = config["archives"], config["chunks"]
+              modes = {}
+              chunk_target = {key: dest for dest, keys in chunks.items() for key in keys}
+              seen = set()
+              total = 0
+              root = Path.cwd()
+              require(Path(os.fsdecode(git("rev-parse", "--show-toplevel").strip())).resolve() == root.resolve(),
+                      "Run from the root of the checked-out repository")
+              for name, expected in archives.items():
+                  f = root / name
+                  require(f.is_file() and not f.is_symlink() and file_hash(f) == expected,
+                          "Missing or mismatched upload: " + name)
+              with tempfile.TemporaryDirectory() as temp:
+                  staged = Path(temp) / "files"
+                  parts = Path(temp) / "parts"
+                  staged.mkdir()
+                  parts.mkdir()
+                  for name in archives:
+                      with zipfile.ZipFile(root / name) as z:
+                          for info in z.infolist():
+                              member = info.orig_filename
+                              key = safe_path(member)
+                              require(key not in seen, "Duplicate archive member: " + member)
+                              seen.add(key)
+                              mode = info.external_attr >> 16
+                              require(stat.S_ISREG(mode) and not info.is_dir() and not (info.flag_bits & 1),
+                                      "Unexpected archive entry type")
+                              total += info.file_size
+                              require(total <= config["bytes"], "Unexpected uncompressed size")
+                              if key.split("/")[0] == PART_DIR:
+                                  require(member in chunk_target, "Unknown split-file segment")
+                                  dest = parts / member
+                                  original = chunk_target[member]
+                              else:
+                                  require(member not in chunks and member not in archives, "Payload name collision")
+                                  dest = staged / member
+                                  original = member
+                              safe_path(original)
+                              mode = "100755" if mode & 0o111 else "100644"
+                              require(modes.setdefault(original, mode) == mode, "Inconsistent file mode")
+                              dest.parent.mkdir(parents=True, exist_ok=True)
+                              with z.open(info) as source, dest.open("xb") as target:
+                                  shutil.copyfileobj(source, target)
+                              require(dest.stat().st_size == info.file_size, "Truncated archive member")
+                  for name, segments in chunks.items():
+                      dest = staged / name
+                      dest.parent.mkdir(parents=True, exist_ok=True)
+                      with dest.open("xb") as target:
+                          for segment in segments:
+                              with (parts / segment).open("rb") as source:
+                                  shutil.copyfileobj(source, target)
+                  names = sorted(modes)
+                  require(len(names) == len({safe_path(name) for name in names}), "Ambiguous filenames")
+                  tree = {name: [modes[name], (staged / name).stat().st_size, file_hash(staged / name)]
+                          for name in names}
+                  require(total == config["bytes"] and tree_hash(tree) == config["tree"],
+                          "Extracted content does not match the reviewed file tree")
+                  tracked = {os.fsdecode(p) for p in git("ls-files", "-z").split(b"\0") if p}
+                  require(WORKFLOW in tracked and set(archives) <= tracked and
+                          tracked <= set(names) | set(archives) | {WORKFLOW},
+                          "Checkout contains unexpected tracked files or is missing uploads")
+                  # Create Git objects directly to preserve original bytes, even with text filters or autocrlf.
+                  paths = b"".join(os.fsencode(staged / name) + b"\n" for name in names)
+                  objects = git("hash-object", "-w", "--no-filters", "--stdin-paths", data=paths).splitlines()
+                  require(len(objects) == len(names), "Incomplete native file tree")
+                  entries = bytearray()
+                  for name, oid in zip(names, objects):
+                      entries.extend(modes[name].encode() + b" blob " + oid + b"\t" + os.fsencode(name) + b"\0")
+                  git("update-index", "-z", "--index-info", data=bytes(entries))
+                  git("update-index", "--force-remove", "-z", "--stdin",
+                      data=b"".join(os.fsencode(n) + b"\0" for n in archives))
+                  for name in archives:
+                      (root / name).unlink()
+                  for name in names:
+                      dest = root / name
+                      require(not dest.is_symlink() and not any(p.is_symlink() for p in dest.parents),
+                              "Unexpected symlink in checkout")
+                      dest.parent.mkdir(parents=True, exist_ok=True)
+                      shutil.copyfile(staged / name, dest)
+                      dest.chmod(0o755 if modes[name] == "100755" else 0o644)
+              print(f"Verified and staged {len(names)} native files from {len(archives)} archive(s).")
+
+          restore({'archives': {'reviewed-nc-author-results-001.zip': '9595faf27c4eb246fc7d949cc8a67aba8c0cc09cebff14491fc1f591423d1cec'}, 'bytes': 3331554, 'tree': 'b9c14ab887a8ff2f7656e761dfcc410ea72a57e663a5dfde20c5eb76501fa14a', 'chunks': {}})
+      - name: Commit the reviewed files to main
+        shell: bash
+        run: |
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -c core.hooksPath=/dev/null commit -m "Publish reviewed files"
+          git -c core.hooksPath=/dev/null push origin HEAD:refs/heads/main
