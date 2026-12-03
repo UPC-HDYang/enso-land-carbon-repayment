@@ -1,0 +1,191 @@
+{
+ "design_c_sha256": "c0d4abc099ac68889eca941d406110e2dc2d39dfd46b37deda5a27c60d3fa899",
+ "addendum_c1_sha256": "662ccabd84568a68215cfb14b1ab3d74f3d0ec8a1ade1545b0378500adf6a6b7",
+ "script_sha256": "80ddbfe9d4493eacbd1ed06ef81d165d01a51fb6b9f7f9461851b609df716887",
+ "lib_sha256": "47264a03bf5dbe2377b162e35bb2635a0b2d6796bd4fd40a5cf1640d9c76ecf7",
+ "n_files_in_sums": 340,
+ "a": {
+  "ACCESS-ESM1-5": {
+   "land_area_rel": -0.002272291635354029,
+   "area_total_rel": -0.00016759970635293886,
+   "region_identical": true,
+   "pass": true
+  },
+  "CESM2": {
+   "land_area_rel": 0.0030093661659522652,
+   "area_total_rel": 0.00019549059312939931,
+   "region_identical": true,
+   "pass": true
+  },
+  "CESM2-FV2": {
+   "land_area_rel": 0.003031078679627708,
+   "area_total_rel": 0.0001954953276235294,
+   "region_identical": true,
+   "pass": true
+  },
+  "CESM2-WACCM": {
+   "land_area_rel": 0.0030093661659522652,
+   "area_total_rel": 0.00019549059312939931,
+   "region_identical": true,
+   "pass": true
+  },
+  "CESM2-WACCM-FV2": {
+   "land_area_rel": 0.003031078679627708,
+   "area_total_rel": 0.0001954953276235294,
+   "region_identical": true,
+   "pass": true
+  },
+  "CMCC-CM2-SR5": {
+   "land_area_rel": -0.014906499145244556,
+   "area_total_rel": 0.00019549059312939931,
+   "region_identical": true,
+   "pass": true
+  },
+  "CMCC-ESM2": {
+   "land_area_rel": -0.014906499145244556,
+   "area_total_rel": 0.00019549059312939931,
+   "region_identical": true,
+   "pass": true
+  },
+  "CNRM-ESM2-1": {
+   "land_area_rel": -0.01619977156797947,
+   "area_total_rel": 0.00013145977072936965,
+   "region_identical": true,
+   "pass": true
+  },
+  "CanESM5": {
+   "land_area_rel": -0.014649209419992704,
+   "area_total_rel": 0.00019549544608632452,
+   "region_identical": true,
+   "pass": true
+  },
+  "CanESM5-CanOE": {
+   "land_area_rel": -0.014649209419992704,
+   "area_total_rel": 0.00019549544608632452,
+   "region_identical": true,
+   "pass": true
+  },
+  "EC-Earth3-Veg": {
+   "land_area_rel": -0.010867154803422818,
+   "area_total_rel": 0.00012641979532546088,
+   "region_identical": true,
+   "pass": true
+  },
+  "EC-Earth3-Veg-LR": {
+   "land_area_rel": -0.014182009321960565,
+   "area_total_rel": 0.0001264177593724991,
+   "region_identical": true,
+   "pass": true
+  },
+  "GISS-E2-1-G": {
+   "land_area_rel": -0.0001393070739011959,
+   "area_total_rel": 0.00012641520941181206,
+   "region_identical": true,
+   "pass": true
+  },
+  "INM-CM4-8": {
+   "land_area_rel": 0.0272328575759464,
+   "area_total_rel": 0.00015426375905880363,
+   "region_identical": true,
+   "pass": true
+  },
+  "INM-CM5-0": {
+   "land_area_rel": 0.0272328575759464,
+   "area_total_rel": 0.00015426375905880363,
+   "region_identical": true,
+   "pass": true
+  },
+  "IPSL-CM6A-LR": {
+   "land_area_rel": -0.016474060666429757,
+   "area_total_rel": 0.0002034133353412404,
+   "region_identical": true,
+   "pass": true
+  },
+  "IPSL-CM6A-MR1": {
+   "status": "no fixed fields",
+   "excluded": true
+  },
+  "MIROC-ES2L": {
+   "land_area_rel": 0.04644887142462628,
+   "area_total_rel": -0.00018751531369409769,
+   "region_identical": true,
+   "pass": true,
+   "accepted": "addendum C1 item 1 (user decision 2026-11-17): excess land from the model's own coarse land-sea mask"
+  },
+  "MPI-ESM-1-2-HAM": {
+   "land_area_rel": -0.012737737140402716,
+   "area_total_rel": 0.0001264156190117216,
+   "region_identical": true,
+   "pass": true
+  },
+  "MPI-ESM1-2-LR": {
+   "land_area_rel": -0.012737737140402716,
+   "area_total_rel": 0.0001264156190117216,
+   "region_identical": true,
+   "pass": true
+  },
+  "MRI-ESM2-0": {
+   "land_area_rel": 0.00034354728324403894,
+   "area_total_rel": 0.00012641265945090296,
+   "region_identical": true,
+   "pass": true
+  },
+  "NorCPM1": {
+   "land_area_rel": -0.00998945189815481,
+   "area_total_rel": 0.00019558938503538847,
+   "region_identical": true,
+   "pass": true
+  },
+  "NorESM2-LM": {
+   "land_area_rel": -0.029776980416192145,
+   "area_total_rel": 0.00019558938503538847,
+   "region_identical": true,
+   "pass": true
+  },
+  "SAM0-UNICON": {
+   "land_area_rel": -0.00121050610700435,
+   "area_total_rel": 0.00019549059312939931,
+   "region_identical": true,
+   "pass": true
+  },
+  "TaiESM1": {
+   "land_area_rel": -0.001210485660238847,
+   "area_total_rel": 0.00019549056164702705,
+   "region_identical": true,
+   "pass": true
+  },
+  "UKESM1-0-LL": {
+   "land_area_rel": -0.013458602428472966,
+   "area_total_rel": 0.0001983179836235749,
+   "region_identical": true,
+   "pass": true
+  }
+ },
+ "b": {
+  "INM-CM5-0": {
+   "sd_jul_jun": 0.3559879622040975,
+   "dunkl": 0.35,
+   "rel": 0.01710846344027872,
+   "pass": true
+  },
+  "CMCC-ESM2": {
+   "sd_jul_jun": 1.3870739676673673,
+   "dunkl": 1.39,
+   "rel": -0.002105059232109796,
+   "pass": true
+  }
+ },
+ "coverage": {
+  "missing_not_excluded": [],
+  "short_or_gaps": [],
+  "pass": true
+ },
+ "c": {
+  "n_files": 6971,
+  "n_sha256_checked": 6971,
+  "n_md5_verified_at_download": 0,
+  "mismatches": [],
+  "pass": true
+ },
+ "pass": true
+}

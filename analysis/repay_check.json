@@ -1,0 +1,78 @@
+{
+ "design_sha256": "0a91122539c33c49cdee26c00acfa94d2e5f4f914b17dffc6df43a0df8ddf157",
+ "addendum_b1_sha256": "1505d697170035f863d23a1ffe6c829700080662ab0a31b16bdf744e20d60f83",
+ "script_sha256": "dad8787426fbf5b607b79e7b18bfc8c8d9f720bd2ddd93991d9ae5c574ccf226",
+ "lib_sha256": "939e62bde4416bc2ca656a753d5a03ec460f9d4aacdc496ffaefc9f96ca5a1e6",
+ "check1": {
+  "CAMS_surface": {
+   "new": 1.8204304553093569,
+   "stored": 1.8204304553093567,
+   "rel_diff": 1.2197368170666972e-16,
+   "pass": true,
+   "first_month": "1979-01",
+   "last_month": "2025-12",
+   "n_fit_R1": 139
+  },
+  "Jena_r57_v2025": {
+   "new": 2.033838410383445,
+   "stored": 2.033838410733802,
+   "rel_diff": 1.7226396887520757e-10,
+   "pass": true,
+   "first_month": "1957-01",
+   "last_month": "2024-12",
+   "n_fit_R1": 139
+  },
+  "CT2026": {
+   "new": 2.4014170602833906,
+   "stored": 2.401417060283391,
+   "rel_diff": 1.849279815633756e-16,
+   "pass": true,
+   "first_month": "2000-01",
+   "last_month": "2025-12",
+   "n_fit_R1": 139
+  },
+  "CAMS_satellite": {
+   "new": 2.0346133290594937,
+   "stored": 2.0346133290594937,
+   "rel_diff": 0.0,
+   "pass": true,
+   "first_month": "2015-01",
+   "last_month": "2025-09",
+   "n_fit_R1": 45
+  },
+  "MIP_LNLGOGIS_EnsMean": {
+   "new": 2.1375419675744634,
+   "stored": 2.137541967574463,
+   "rel_diff": 2.0775695475770463e-16,
+   "pass": true,
+   "first_month": "2015-01",
+   "last_month": "2020-12",
+   "n_fit_R1": 29
+  }
+ },
+ "check2": {
+  "1997": {
+   "new": -2.586075219739137,
+   "stored": -2.586075219739062,
+   "rel_diff": 2.8849503945340944e-14,
+   "pass": true,
+   "n_fit": 25
+  },
+  "2015": {
+   "new": -1.8598691265849858,
+   "stored": -1.8598691265849219,
+   "rel_diff": 3.438351941237469e-14,
+   "pass": true,
+   "n_fit": 25
+  },
+  "2023": {
+   "new": -2.8412624009727065,
+   "stored": -2.8412624009726275,
+   "rel_diff": 2.782139352079952e-14,
+   "pass": true,
+   "n_fit": 25
+  }
+ },
+ "cache_sha256": "a05595036850bac9fc1003594546690b79980f8945c5eb61a652c1ae790aadea",
+ "all_pass": true
+}

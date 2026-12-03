@@ -1,0 +1,547 @@
+{
+ "design_sha256": "0a91122539c33c49cdee26c00acfa94d2e5f4f914b17dffc6df43a0df8ddf157",
+ "addendum_b1_sha256": "1505d697170035f863d23a1ffe6c829700080662ab0a31b16bdf744e20d60f83",
+ "script_sha256": "a385fa13f95bf71382fa33d5bcd505b84978e21407294289025d818079c61908",
+ "B1_g": {
+  "1972": {
+   "class": "loss_not_clear",
+   "h": 3,
+   "L_Bm": 1.0081675886617691,
+   "R": null,
+   "R_corr_Bm": null,
+   "D_Bm": null,
+   "unavailable_baselines": null,
+   "mean_ONI_recovery": -0.6352777777777779
+  },
+  "1987": {
+   "class": "not_repaid",
+   "h": 2,
+   "L_Bm": 4.0084021439935835,
+   "R": {
+    "Bm": 0.14866194195437407,
+    "B2": 0.1920654728466402,
+    "B3": 0.1532562324464321
+   },
+   "R_corr_Bm": 0.1318398457349329,
+   "D_Bm": 3.412505297133421,
+   "unavailable_baselines": [],
+   "mean_ONI_recovery": -0.1745833333333333
+  },
+  "1997": {
+   "class": "partial",
+   "h": 3,
+   "L_Bm": 2.9742835686191076,
+   "R": {
+    "Bm": 0.5661606325169505,
+    "B2": 0.6237439332452958,
+    "B3": 0.6038050269809183
+   },
+   "R_corr_Bm": 0.5409274881877887,
+   "D_Bm": 1.290361302124941,
+   "unavailable_baselines": [],
+   "mean_ONI_recovery": -0.7136111111111112
+  },
+  "2009": {
+   "class": "loss_not_clear",
+   "h": 3,
+   "L_Bm": -1.305708295308519,
+   "R": null,
+   "R_corr_Bm": null,
+   "D_Bm": null,
+   "unavailable_baselines": null,
+   "mean_ONI_recovery": -0.36472222222222217
+  },
+  "2015": {
+   "class": "not_repaid",
+   "h": 3,
+   "L_Bm": 2.4456733461174416,
+   "R": {
+    "Bm": -0.004855221227275131,
+    "B2": -0.15624871222515993,
+    "B3": null
+   },
+   "R_corr_Bm": -0.030088365556436875,
+   "D_Bm": 2.457547631262492,
+   "unavailable_baselines": [
+    "B3"
+   ],
+   "mean_ONI_recovery": 0.24416666666666664
+  },
+  "2023": {
+   "class": "no_recovery_window",
+   "h": null,
+   "L_Bm": 3.514887007461827,
+   "R": null,
+   "R_corr_Bm": null,
+   "D_Bm": null,
+   "unavailable_baselines": null,
+   "mean_ONI_recovery": null
+  }
+ },
+ "B1_g_ocean_R_range": {
+  "1987": {
+   "min": 0.045771243201118396,
+   "max": 0.2723991089674253,
+   "n": 12
+  },
+  "1997": {
+   "min": 0.39317461443255947,
+   "max": 0.8879299052790536,
+   "n": 12
+  },
+  "2015": {
+   "min": -0.21636576222714393,
+   "max": 0.3138393743283814,
+   "n": 12
+  }
+ },
+ "B1_g_pooled_R2": {
+  "events": {
+   "1987": 0.14866194195437407,
+   "1997": 0.6478335941245643,
+   "2015": 0.12582486726585476
+  },
+  "mean": 0.3074401344482644,
+  "p10_p90": [
+   0.1334372254953612,
+   0.4814430434011676
+  ]
+ },
+ "B1_p": {
+  "1972": {
+   "global_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "tropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "extratropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "SA_tropical": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "N_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "S_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "Trop_Asia": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   }
+  },
+  "1987": {
+   "global_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 2
+   },
+   "tropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 2
+   },
+   "extratropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 2
+   },
+   "SA_tropical": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 2
+   },
+   "N_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {
+     "Jena_r57_v2025": -0.9532437954821397
+    },
+    "h": 2
+   },
+   "S_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 2
+   },
+   "Trop_Asia": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 2
+   }
+  },
+  "1997": {
+   "global_land": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": 0.1363413101748667,
+     "Jena_r57_v2025": 0.38169264615070786
+    },
+    "h": 3
+   },
+   "tropical_land": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": -0.10255514218874344,
+     "Jena_r57_v2025": 0.5581115306520916
+    },
+    "h": 3
+   },
+   "extratropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {
+     "Jena_r57_v2025": 0.027479307690261974
+    },
+    "h": 3
+   },
+   "SA_tropical": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": -1.7349798605472118,
+     "Jena_r57_v2025": 0.7173070379318046
+    },
+    "h": 3
+   },
+   "N_Africa": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": 1.7708397900071806,
+     "Jena_r57_v2025": 0.31529922935195653
+    },
+    "h": 3
+   },
+   "S_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {
+     "Jena_r57_v2025": 0.7391373704268708
+    },
+    "h": 3
+   },
+   "Trop_Asia": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": 0.1964444437173026,
+     "Jena_r57_v2025": 0.316967411526381
+    },
+    "h": 3
+   }
+  },
+  "2009": {
+   "global_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "tropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "extratropical_land": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "SA_tropical": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "N_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {
+     "Jena_r57_v2025": 1.0758248373258907
+    },
+    "h": 3
+   },
+   "S_Africa": {
+    "class": "too_few_products",
+    "R_by_product": {},
+    "h": 3
+   },
+   "Trop_Asia": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": -1.3466171464432184,
+     "Jena_r57_v2025": 0.731328916865057,
+     "CT2026": -1.1161305057572313
+    },
+    "h": 3
+   }
+  },
+  "2015": {
+   "global_land": {
+    "class": "not_repaid",
+    "R_by_product": {
+     "CAMS_surface": -0.5436278581000061,
+     "Jena_r57_v2025": -0.9254186466385131,
+     "CT2026": -0.5345607073754494
+    },
+    "h": 3
+   },
+   "tropical_land": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": -0.10618993119940388,
+     "Jena_r57_v2025": -0.1826389413625797,
+     "CT2026": 0.23003866984129495
+    },
+    "h": 3
+   },
+   "extratropical_land": {
+    "class": "not_repaid_two_products",
+    "R_by_product": {
+     "CAMS_surface": -1.1789447207165422,
+     "Jena_r57_v2025": -1.8018631613783676
+    },
+    "h": 3
+   },
+   "SA_tropical": {
+    "class": "too_few_products",
+    "R_by_product": {
+     "Jena_r57_v2025": -0.27552212870985726
+    },
+    "h": 3
+   },
+   "N_Africa": {
+    "class": "undetermined",
+    "R_by_product": {
+     "Jena_r57_v2025": 0.5718741251519792,
+     "CT2026": 0.9736037097682686
+    },
+    "h": 3
+   },
+   "S_Africa": {
+    "class": "not_repaid",
+    "R_by_product": {
+     "CAMS_surface": -1.8256039560692083,
+     "Jena_r57_v2025": -1.1099648824940733,
+     "CT2026": -0.7833782178132602
+    },
+    "h": 3
+   },
+   "Trop_Asia": {
+    "class": "undetermined",
+    "R_by_product": {
+     "CAMS_surface": 0.9244677395087418,
+     "Jena_r57_v2025": 0.5337066390916448,
+     "CT2026": 0.7803964682260753
+    },
+    "h": 3
+   }
+  }
+ },
+ "B2": {
+  "rho": "below",
+  "mean_anomaly": "not_detected",
+  "values": {
+   "GCB_annual": {
+    "rho": 0.36447170677083957,
+    "rho_90": [
+     0.21657431101719982,
+     0.6530594417970151
+    ],
+    "mean_anomaly_PgC_yr": 0.1386214427055758,
+    "mean_anomaly_90": [
+     -0.08387571007470279,
+     0.28376610006685793
+    ],
+    "n": 57
+   },
+   "CAMS_surface_monthly": {
+    "rho": 0.23257035675142312,
+    "rho_90": [
+     0.13093867214170507,
+     0.4278346158179097
+    ],
+    "mean_anomaly_PgC_yr": 0.5396640887587509,
+    "mean_anomaly_90": [
+     0.21268726452381853,
+     0.7033565814999271
+    ],
+    "n": 476
+   },
+   "Jena_monthly": {
+    "rho": 0.3656282039521594,
+    "rho_90": [
+     0.24764792874929828,
+     0.5807920335755067
+    ],
+    "mean_anomaly_PgC_yr": 0.39952960465911014,
+    "mean_anomaly_90": [
+     0.11270315224658475,
+     0.5825725034325534
+    ],
+    "n": 476
+   }
+  },
+  "tropical_land_monthly": {
+   "CAMS_surface": {
+    "rho": 0.31276153269468804,
+    "rho_90": [
+     0.13331540234429545,
+     0.7835765004959501
+    ],
+    "mean_anomaly_PgC_yr": 0.27144562045142606,
+    "mean_anomaly_90": [
+     0.037151187345577874,
+     0.3944928258226012
+    ]
+   },
+   "Jena_r57_v2025": {
+    "rho": 0.6427198162833948,
+    "rho_90": [
+     0.49444986027155047,
+     0.9530167055475618
+    ],
+    "mean_anomaly_PgC_yr": 0.08958553870415967,
+    "mean_anomaly_90": [
+     -0.07897102420689271,
+     0.20581170796401005
+    ]
+   }
+  },
+  "GCB_mean_anomaly_share_of_2015_2024_sink": 0.05825387514197261
+ },
+ "B3": {
+  "1972": "too_few_products",
+  "1987": "too_few_products",
+  "1997": "too_few_products",
+  "2009": "undetermined",
+  "2015": "mainly_tropical"
+ },
+ "B4": {
+  "global": {
+   "class": "partial",
+   "unavailable": [
+    "B3"
+   ]
+  },
+  "global_Bm": {
+   "available": true,
+   "L": 3.774578049277765,
+   "P_18mo": 1.4859534990721954,
+   "R_18mo": 0.39367406890858186,
+   "D_18mo": 2.2886245502055695,
+   "R_corr_18mo": 0.38105749674400097,
+   "P_18mo_cams_ocean": 1.487689888450852,
+   "R_18mo_cams_ocean": 0.39413409102389857
+  },
+  "products_class": {
+   "global_land": "not_repaid_two_products",
+   "tropical_land": "undetermined"
+  },
+  "products": {
+   "CAMS_surface": {
+    "global_land": 0.053416418737419515,
+    "tropical_land": 0.3265642522453036
+   },
+   "CT2026": {
+    "global_land": -0.12869478155598807,
+    "tropical_land": 0.015032949829459673
+   },
+   "CAMS_satellite": {
+    "global_land": 0.4223858570855852,
+    "tropical_land": 0.4241531325233336
+   }
+  }
+ },
+ "B5": {
+  "2009": {
+   "fire_anomaly_PgC": {
+    "slow": -0.03491928642248804,
+    "fast": 0.09171526724523028,
+    "other": 0.0010092526271410945
+   },
+   "total_PgC": 0.05780523344988334,
+   "L_median": 0.5854973422103759,
+   "share_of_L": {
+    "slow": -0.0596403841743506,
+    "fast": 0.15664506161374844,
+    "other": 0.0017237527045485008
+   }
+  },
+  "2015": {
+   "fire_anomaly_PgC": {
+    "slow": 0.2524949610894649,
+    "fast": 0.33370142977228007,
+    "other": -0.002564118577385904
+   },
+   "total_PgC": 0.5836322722843591,
+   "L_median": 2.452708122219625,
+   "share_of_L": {
+    "slow": 0.10294537650120585,
+    "fast": 0.13605427680089818,
+    "other": -0.0010454234460908689
+   }
+  },
+  "2023": {
+   "fire_anomaly_PgC": {
+    "slow": 0.28710462704838097,
+    "fast": 0.09327982619977575,
+    "other": -0.002842924552909189
+   },
+   "total_PgC": 0.37754152869524754,
+   "L_median": 2.568150077058964,
+   "share_of_L": {
+    "slow": 0.11179433383315829,
+    "fast": 0.036321797169501666,
+    "other": -0.00110699315367305
+   }
+  },
+  "1997": {
+   "fire_anomaly_PgC": null,
+   "total_PgC": 1.4784630935567198,
+   "L_median": null,
+   "share_of_L": null
+  }
+ },
+ "B6": {
+  "1972": {
+   "n_models_clear_loss": 5,
+   "median_R": 0.7440155459195398,
+   "q25_q75": [
+    0.499923161117572,
+    2.7298813442509156
+   ]
+  },
+  "1987": {
+   "n_models_clear_loss": 15,
+   "median_R": 0.8649679874254842,
+   "q25_q75": [
+    0.3239357136272659,
+    1.1911805153426513
+   ]
+  },
+  "1997": {
+   "n_models_clear_loss": 2,
+   "median_R": -0.04099501616035661,
+   "q25_q75": [
+    -0.8233823647739926,
+    0.7413923324532794
+   ]
+  },
+  "2015": {
+   "n_models_clear_loss": 10,
+   "median_R": 0.5108489004742939,
+   "q25_q75": [
+    0.19879094376172854,
+    0.774916304190723
+   ]
+  }
+ }
+}

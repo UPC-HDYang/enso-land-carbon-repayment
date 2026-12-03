@@ -1,0 +1,20 @@
+IPSL-CM6A-MR1	fixed fields	no fx areacella on DKRZ or CEDA	2026-11-17T14:21:41Z
+ACCESS-ESM1-5	ACCESS-ESM1-5_piControl_Amon_ts_r1i1p1f1	ACCESS-ESM1-5_piControl_Amon_ts_r1i1p1f1 ts_Amon_ACCESS-ESM1-5_piControl_r1i1p1f1_gn_010101-060012.nc: failed on DKRZ and CEDA	2026-11-17T14:44:41Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Lmon_nbp_r2i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:05:16Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Lmon_nbp_r3i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:05:18Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Lmon_nbp_r4i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:05:19Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Lmon_nbp_r5i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:05:21Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Amon_ts_r2i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:06:07Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Amon_ts_r3i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:06:08Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Amon_ts_r4i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:06:10Z
+CMCC-CM2-SR5	CMCC-CM2-SR5_historical_Amon_ts_r5i1p2f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T15:06:11Z
+CMCC-ESM2	CMCC-ESM2_piControl_Lmon_nbp_r1i1p1f1	no files on DKRZ or CEDA (2 file records on other nodes)	2026-11-17T15:07:17Z
+CMCC-ESM2	CMCC-ESM2_piControl_Amon_ts_r1i1p1f1	CMCC-ESM2_piControl_Amon_ts_r1i1p1f1 ts_Amon_CMCC-ESM2_piControl_r1i1p1f1_gn_210001-234912.nc: failed on DKRZ and CEDA	2026-11-17T15:29:57Z
+IPSL-CM6A-LR	IPSL-CM6A-LR_piControl_Lmon_nbp_r1i1p1f1	no files on DKRZ or CEDA (7 file records on other nodes)	2026-11-17T18:13:59Z
+TaiESM1	TaiESM1_historical_Lmon_nbp_r2i1p1f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T19:54:54Z
+TaiESM1	TaiESM1_historical_Amon_ts_r2i1p1f1	no files on DKRZ or CEDA (1 file records on other nodes)	2026-11-17T19:55:43Z
+IPSL-CM6A-MR1	fixed fields	no fx areacella on DKRZ or CEDA	2026-11-17T23:15:40Z
+ACCESS-ESM1-5	ACCESS-ESM1-5_piControl_Amon_ts_r1i1p1f1	RETRIED once at the user's request 2026-11-18 ('Retry once'): same two nodes (DKRZ, CEDA), no 403 involved; lifts the exclusion above if the dataset becomes present	2026-11-18T00:46:06Z
+CMCC-ESM2	CMCC-ESM2_piControl_Amon_ts_r1i1p1f1	RETRIED once at the user's request 2026-11-18 ('Retry once'): same two nodes (DKRZ, CEDA), no 403 involved; lifts the exclusion above if the dataset becomes present	2026-11-18T00:46:06Z
+EC-Earth3-Veg	EC-Earth3-Veg_historical_Amon_pr_r2i1p1f1	EC-Earth3-Veg_historical_Amon_pr_r2i1p1f1 pr_Amon_EC-Earth3-Veg_historical_r2i1p1f1_gr_195901-195912.nc: failed on DKRZ and CEDA	2026-11-18T01:09:03Z
+EC-Earth3-Veg	EC-Earth3-Veg_ssp245_Amon_ts_r1i1p1f1	EC-Earth3-Veg_ssp245_Amon_ts_r1i1p1f1 ts_Amon_EC-Earth3-Veg_ssp245_r1i1p1f1_gr_203801-203812.nc: failed on DKRZ and CEDA	2026-11-18T01:11:39Z

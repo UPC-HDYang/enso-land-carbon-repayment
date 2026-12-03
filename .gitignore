@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv*/
+figures/
+data/raw/
+fetch/cmip6_work/
+fetch/smos_work/

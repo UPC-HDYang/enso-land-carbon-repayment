@@ -1,0 +1,50 @@
+{
+ "design_c_sha256": "c0d4abc099ac68889eca941d406110e2dc2d39dfd46b37deda5a27c60d3fa899",
+ "script_sha256": "c7b432be4f86fc2fe55fa36b53cd4522cafc253df1f8afff4c122d9b520e6ce8",
+ "lib_sha256": "6df872506d443aa0700aa4bff568ba2c9b0f6e588a475a0f77768700f162b9b1",
+ "repay_lib_sha256": "939e62bde4416bc2ca656a753d5a03ec460f9d4aacdc496ffaefc9f96ca5a1e6",
+ "K1": {
+  "n": 57,
+  "c_plus": 0.0,
+  "c_minus": 0.0,
+  "rho": 0.0,
+  "mean_anomaly": 0.0,
+  "rho_90": 0.0,
+  "mean_90": 0.0,
+  "c_plus_90": 0.0,
+  "c_minus_90": 0.0,
+  "asym_boot_rho_90": 0.0,
+  "pass": true
+ },
+ "K2": {
+  "models": [
+   "CABLE-POP",
+   "CLASSIC",
+   "CLM-FATES",
+   "CLM6.0",
+   "DLEM",
+   "ED",
+   "ELM",
+   "ELM-FATES",
+   "GDSTEM",
+   "IBIS",
+   "ISAM",
+   "JSBACH",
+   "JULES-ES",
+   "LPJ-EOSIM",
+   "LPJ-GUESS",
+   "LPJml",
+   "LPX",
+   "Multi-model mean",
+   "Orchidee",
+   "SDGVM",
+   "VISIT",
+   "VISIT-UT",
+   "iMAPLE"
+  ],
+  "n_compared": 46,
+  "max_abs_diff": 0.0,
+  "pass": true
+ },
+ "pass": true
+}

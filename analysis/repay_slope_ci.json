@@ -1,0 +1,36 @@
+{
+ "design_sha256": "0a91122539c33c49cdee26c00acfa94d2e5f4f914b17dffc6df43a0df8ddf157",
+ "addendum_b4_sha256": "669e68dec785c077182bdd5d0c2da56d8f234054ae40dd335cc982440fbf9ec5",
+ "script_sha256": "d746151ac9ca61abf81b73ab8966241f552d3c59641ac84d584c3f5d90748247",
+ "lib_sha256": "939e62bde4416bc2ca656a753d5a03ec460f9d4aacdc496ffaefc9f96ca5a1e6",
+ "label": "descriptive, not pre-specified (figure only)",
+ "seed": 20261110,
+ "n_boot": 10000,
+ "block_years": 4,
+ "n_years": 57,
+ "point": {
+  "c_plus": 1.5406144330877694,
+  "c_minus": 0.5615103719032887,
+  "rho": 0.36447170677083957,
+  "mean_anomaly_PgC_yr": 0.1386214427055758
+ },
+ "c_plus_90": [
+  1.01850419375366,
+  1.937272160675822
+ ],
+ "c_minus_90": [
+  0.3614925801190553,
+  0.7633575630752972
+ ],
+ "check": {
+  "point_estimates_reproduced": true,
+  "rho_90_reproduced": [
+   0.21657431101719982,
+   0.6530594417970151
+  ],
+  "mean_anomaly_90_reproduced": [
+   -0.08387571007470279,
+   0.28376610006685793
+  ]
+ }
+}

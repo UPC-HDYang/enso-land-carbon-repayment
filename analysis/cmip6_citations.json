@@ -1,0 +1,720 @@
+{
+ "experiment_level": {
+  "CMIP6.CMIP.AS-RCEC.TaiESM1.historical": {
+   "source": "TaiESM1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.AS-RCEC.TaiESM1.piControl": {
+   "source": "TaiESM1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CCCma.CanESM5.historical": {
+   "source": "CanESM5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CCCma.CanESM5.piControl": {
+   "source": "CanESM5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CCCma.CanESM5-CanOE.historical": {
+   "source": "CanESM5-CanOE",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CCCma.CanESM5-CanOE.piControl": {
+   "source": "CanESM5-CanOE",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CMCC.CMCC-CM2-SR5.historical": {
+   "source": "CMCC-CM2-SR5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CMCC.CMCC-CM2-SR5.piControl": {
+   "source": "CMCC-CM2-SR5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CMCC.CMCC-ESM2.historical": {
+   "source": "CMCC-ESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CMCC.CMCC-ESM2.piControl": {
+   "source": "CMCC-ESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CNRM-CERFACS.CNRM-ESM2-1.historical": {
+   "source": "CNRM-ESM2-1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CNRM-CERFACS.CNRM-ESM2-1.piControl": {
+   "source": "CNRM-ESM2-1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CSIRO.ACCESS-ESM1-5.historical": {
+   "source": "ACCESS-ESM1-5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.CSIRO.ACCESS-ESM1-5.piControl": {
+   "source": "ACCESS-ESM1-5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-Veg.historical": {
+   "source": "EC-Earth3-Veg",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-Veg.piControl": {
+   "source": "EC-Earth3-Veg",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-Veg-LR.historical": {
+   "source": "EC-Earth3-Veg-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-Veg-LR.piControl": {
+   "source": "EC-Earth3-Veg-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.HAMMOZ-Consortium.MPI-ESM-1-2-HAM.historical": {
+   "source": "MPI-ESM-1-2-HAM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.HAMMOZ-Consortium.MPI-ESM-1-2-HAM.piControl": {
+   "source": "MPI-ESM-1-2-HAM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.INM.INM-CM4-8.historical": {
+   "source": "INM-CM4-8",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.INM.INM-CM4-8.piControl": {
+   "source": "INM-CM4-8",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.INM.INM-CM5-0.historical": {
+   "source": "INM-CM5-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.INM.INM-CM5-0.piControl": {
+   "source": "INM-CM5-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.IPSL.IPSL-CM6A-LR.historical": {
+   "source": "IPSL-CM6A-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.IPSL.IPSL-CM6A-LR.piControl": {
+   "source": "IPSL-CM6A-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MIROC.MIROC-ES2L.historical": {
+   "source": "MIROC-ES2L",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MIROC.MIROC-ES2L.piControl": {
+   "source": "MIROC-ES2L",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MOHC.UKESM1-0-LL.historical": {
+   "source": "UKESM1-0-LL",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MOHC.UKESM1-0-LL.piControl": {
+   "source": "UKESM1-0-LL",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MPI-M.MPI-ESM1-2-LR.historical": {
+   "source": "MPI-ESM1-2-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MPI-M.MPI-ESM1-2-LR.piControl": {
+   "source": "MPI-ESM1-2-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MRI.MRI-ESM2-0.historical": {
+   "source": "MRI-ESM2-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.MRI.MRI-ESM2-0.piControl": {
+   "source": "MRI-ESM2-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NASA-GISS.GISS-E2-1-G.historical": {
+   "source": "GISS-E2-1-G",
+   "licence": [
+    "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+   ]
+  },
+  "CMIP6.CMIP.NASA-GISS.GISS-E2-1-G.piControl": {
+   "source": "GISS-E2-1-G",
+   "licence": [
+    "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2.historical": {
+   "source": "CESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2.piControl": {
+   "source": "CESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2-FV2.historical": {
+   "source": "CESM2-FV2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2-FV2.piControl": {
+   "source": "CESM2-FV2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2-WACCM.historical": {
+   "source": "CESM2-WACCM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2-WACCM.piControl": {
+   "source": "CESM2-WACCM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2-WACCM-FV2.historical": {
+   "source": "CESM2-WACCM-FV2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCAR.CESM2-WACCM-FV2.piControl": {
+   "source": "CESM2-WACCM-FV2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCC.NorCPM1.historical": {
+   "source": "NorCPM1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCC.NorCPM1.piControl": {
+   "source": "NorCPM1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCC.NorESM2-LM.historical": {
+   "source": "NorESM2-LM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.NCC.NorESM2-LM.piControl": {
+   "source": "NorESM2-LM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.SNU.SAM0-UNICON.historical": {
+   "source": "SAM0-UNICON",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.CMIP.SNU.SAM0-UNICON.piControl": {
+   "source": "SAM0-UNICON",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.AS-RCEC.TaiESM1.ssp245": {
+   "source": "TaiESM1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.AS-RCEC.TaiESM1.ssp585": {
+   "source": "TaiESM1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CCCma.CanESM5.ssp245": {
+   "source": "CanESM5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CCCma.CanESM5.ssp585": {
+   "source": "CanESM5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CCCma.CanESM5-CanOE.ssp245": {
+   "source": "CanESM5-CanOE",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CCCma.CanESM5-CanOE.ssp585": {
+   "source": "CanESM5-CanOE",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CMCC.CMCC-CM2-SR5.ssp245": {
+   "source": "CMCC-CM2-SR5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CMCC.CMCC-CM2-SR5.ssp585": {
+   "source": "CMCC-CM2-SR5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp245": {
+   "source": "CMCC-ESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CMCC.CMCC-ESM2.ssp585": {
+   "source": "CMCC-ESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CNRM-CERFACS.CNRM-ESM2-1.ssp245": {
+   "source": "CNRM-ESM2-1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CNRM-CERFACS.CNRM-ESM2-1.ssp585": {
+   "source": "CNRM-ESM2-1",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CSIRO.ACCESS-ESM1-5.ssp245": {
+   "source": "ACCESS-ESM1-5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.CSIRO.ACCESS-ESM1-5.ssp585": {
+   "source": "ACCESS-ESM1-5",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.EC-Earth-Consortium.EC-Earth3-Veg.ssp585": {
+   "source": "EC-Earth3-Veg",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.EC-Earth-Consortium.EC-Earth3-Veg-LR.ssp245": {
+   "source": "EC-Earth3-Veg-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.EC-Earth-Consortium.EC-Earth3-Veg-LR.ssp585": {
+   "source": "EC-Earth3-Veg-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.INM.INM-CM4-8.ssp245": {
+   "source": "INM-CM4-8",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.INM.INM-CM4-8.ssp585": {
+   "source": "INM-CM4-8",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.INM.INM-CM5-0.ssp245": {
+   "source": "INM-CM5-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.INM.INM-CM5-0.ssp585": {
+   "source": "INM-CM5-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.IPSL.IPSL-CM6A-LR.ssp245": {
+   "source": "IPSL-CM6A-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.IPSL.IPSL-CM6A-LR.ssp585": {
+   "source": "IPSL-CM6A-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MIROC.MIROC-ES2L.ssp245": {
+   "source": "MIROC-ES2L",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MIROC.MIROC-ES2L.ssp585": {
+   "source": "MIROC-ES2L",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MOHC.UKESM1-0-LL.ssp245": {
+   "source": "UKESM1-0-LL",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MOHC.UKESM1-0-LL.ssp585": {
+   "source": "UKESM1-0-LL",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MPI-M.MPI-ESM1-2-LR.ssp245": {
+   "source": "MPI-ESM1-2-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MPI-M.MPI-ESM1-2-LR.ssp585": {
+   "source": "MPI-ESM1-2-LR",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp245": {
+   "source": "MRI-ESM2-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.MRI.MRI-ESM2-0.ssp585": {
+   "source": "MRI-ESM2-0",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NASA-GISS.GISS-E2-1-G.ssp245": {
+   "source": "GISS-E2-1-G",
+   "licence": [
+    "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NASA-GISS.GISS-E2-1-G.ssp585": {
+   "source": "GISS-E2-1-G",
+   "licence": [
+    "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NCAR.CESM2.ssp245": {
+   "source": "CESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NCAR.CESM2.ssp585": {
+   "source": "CESM2",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NCAR.CESM2-WACCM.ssp245": {
+   "source": "CESM2-WACCM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NCAR.CESM2-WACCM.ssp585": {
+   "source": "CESM2-WACCM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NCC.NorESM2-LM.ssp245": {
+   "source": "NorESM2-LM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  },
+  "CMIP6.ScenarioMIP.NCC.NorESM2-LM.ssp585": {
+   "source": "NorESM2-LM",
+   "licence": [
+    "Creative Commons Attribution 4.0 International License (CC BY 4.0)"
+   ]
+  }
+ },
+ "model_mip": {
+  "10.22033/ESGF/CMIP6.2288": {
+   "source": "ACCESS-ESM1-5",
+   "doi": "10.22033/ESGF/CMIP6.2288"
+  },
+  "10.22033/ESGF/CMIP6.2291": {
+   "source": "ACCESS-ESM1-5",
+   "doi": "10.22033/ESGF/CMIP6.2291"
+  },
+  "10.22033/ESGF/CMIP6.1303": {
+   "source": "CanESM5",
+   "doi": "10.22033/ESGF/CMIP6.1303"
+  },
+  "10.22033/ESGF/CMIP6.1317": {
+   "source": "CanESM5",
+   "doi": "10.22033/ESGF/CMIP6.1317"
+  },
+  "10.22033/ESGF/CMIP6.10205": {
+   "source": "CanESM5-CanOE",
+   "doi": "10.22033/ESGF/CMIP6.10205"
+  },
+  "10.22033/ESGF/CMIP6.10207": {
+   "source": "CanESM5-CanOE",
+   "doi": "10.22033/ESGF/CMIP6.10207"
+  },
+  "10.22033/ESGF/CMIP6.2185": {
+   "source": "CESM2",
+   "doi": "10.22033/ESGF/CMIP6.2185"
+  },
+  "10.22033/ESGF/CMIP6.2201": {
+   "source": "CESM2",
+   "doi": "10.22033/ESGF/CMIP6.2201"
+  },
+  "10.22033/ESGF/CMIP6.11281": {
+   "source": "CESM2-FV2",
+   "doi": "10.22033/ESGF/CMIP6.11281"
+  },
+  "10.22033/ESGF/CMIP6.10024": {
+   "source": "CESM2-WACCM",
+   "doi": "10.22033/ESGF/CMIP6.10024"
+  },
+  "10.22033/ESGF/CMIP6.10026": {
+   "source": "CESM2-WACCM",
+   "doi": "10.22033/ESGF/CMIP6.10026"
+  },
+  "10.22033/ESGF/CMIP6.11282": {
+   "source": "CESM2-WACCM-FV2",
+   "doi": "10.22033/ESGF/CMIP6.11282"
+  },
+  "10.22033/ESGF/CMIP6.1362": {
+   "source": "CMCC-CM2-SR5",
+   "doi": "10.22033/ESGF/CMIP6.1362"
+  },
+  "10.22033/ESGF/CMIP6.1365": {
+   "source": "CMCC-CM2-SR5",
+   "doi": "10.22033/ESGF/CMIP6.1365"
+  },
+  "10.22033/ESGF/CMIP6.13164": {
+   "source": "CMCC-ESM2",
+   "doi": "10.22033/ESGF/CMIP6.13164"
+  },
+  "10.22033/ESGF/CMIP6.13168": {
+   "source": "CMCC-ESM2",
+   "doi": "10.22033/ESGF/CMIP6.13168"
+  },
+  "10.22033/ESGF/CMIP6.1391": {
+   "source": "CNRM-ESM2-1",
+   "doi": "10.22033/ESGF/CMIP6.1391"
+  },
+  "10.22033/ESGF/CMIP6.1395": {
+   "source": "CNRM-ESM2-1",
+   "doi": "10.22033/ESGF/CMIP6.1395"
+  },
+  "10.22033/ESGF/CMIP6.642": {
+   "source": "EC-Earth3-Veg",
+   "doi": "10.22033/ESGF/CMIP6.642"
+  },
+  "10.22033/ESGF/CMIP6.727": {
+   "source": "EC-Earth3-Veg",
+   "doi": "10.22033/ESGF/CMIP6.727"
+  },
+  "10.22033/ESGF/CMIP6.643": {
+   "source": "EC-Earth3-Veg-LR",
+   "doi": "10.22033/ESGF/CMIP6.643"
+  },
+  "10.22033/ESGF/CMIP6.728": {
+   "source": "EC-Earth3-Veg-LR",
+   "doi": "10.22033/ESGF/CMIP6.728"
+  },
+  "10.22033/ESGF/CMIP6.1400": {
+   "source": "GISS-E2-1-G",
+   "doi": "10.22033/ESGF/CMIP6.1400"
+  },
+  "10.22033/ESGF/CMIP6.2074": {
+   "source": "GISS-E2-1-G",
+   "doi": "10.22033/ESGF/CMIP6.2074"
+  },
+  "10.22033/ESGF/CMIP6.1422": {
+   "source": "INM-CM4-8",
+   "doi": "10.22033/ESGF/CMIP6.1422"
+  },
+  "10.22033/ESGF/CMIP6.12321": {
+   "source": "INM-CM4-8",
+   "doi": "10.22033/ESGF/CMIP6.12321"
+  },
+  "10.22033/ESGF/CMIP6.1423": {
+   "source": "INM-CM5-0",
+   "doi": "10.22033/ESGF/CMIP6.1423"
+  },
+  "10.22033/ESGF/CMIP6.12322": {
+   "source": "INM-CM5-0",
+   "doi": "10.22033/ESGF/CMIP6.12322"
+  },
+  "10.22033/ESGF/CMIP6.1534": {
+   "source": "IPSL-CM6A-LR",
+   "doi": "10.22033/ESGF/CMIP6.1534"
+  },
+  "10.22033/ESGF/CMIP6.1532": {
+   "source": "IPSL-CM6A-LR",
+   "doi": "10.22033/ESGF/CMIP6.1532"
+  },
+  "10.22033/ESGF/CMIP6.902": {
+   "source": "MIROC-ES2L",
+   "doi": "10.22033/ESGF/CMIP6.902"
+  },
+  "10.22033/ESGF/CMIP6.936": {
+   "source": "MIROC-ES2L",
+   "doi": "10.22033/ESGF/CMIP6.936"
+  },
+  "10.22033/ESGF/CMIP6.1622": {
+   "source": "MPI-ESM-1-2-HAM",
+   "doi": "10.22033/ESGF/CMIP6.1622"
+  },
+  "10.22033/ESGF/CMIP6.742": {
+   "source": "MPI-ESM1-2-LR",
+   "doi": "10.22033/ESGF/CMIP6.742"
+  },
+  "10.22033/ESGF/CMIP6.793": {
+   "source": "MPI-ESM1-2-LR",
+   "doi": "10.22033/ESGF/CMIP6.793"
+  },
+  "10.22033/ESGF/CMIP6.621": {
+   "source": "MRI-ESM2-0",
+   "doi": "10.22033/ESGF/CMIP6.621"
+  },
+  "10.22033/ESGF/CMIP6.638": {
+   "source": "MRI-ESM2-0",
+   "doi": "10.22033/ESGF/CMIP6.638"
+  },
+  "10.22033/ESGF/CMIP6.10843": {
+   "source": "NorCPM1",
+   "doi": "10.22033/ESGF/CMIP6.10843"
+  },
+  "10.22033/ESGF/CMIP6.502": {
+   "source": "NorESM2-LM",
+   "doi": "10.22033/ESGF/CMIP6.502"
+  },
+  "10.22033/ESGF/CMIP6.604": {
+   "source": "NorESM2-LM",
+   "doi": "10.22033/ESGF/CMIP6.604"
+  },
+  "10.22033/ESGF/CMIP6.1489": {
+   "source": "SAM0-UNICON",
+   "doi": "10.22033/ESGF/CMIP6.1489"
+  },
+  "10.22033/ESGF/CMIP6.9684": {
+   "source": "TaiESM1",
+   "doi": "10.22033/ESGF/CMIP6.9684"
+  },
+  "10.22033/ESGF/CMIP6.9688": {
+   "source": "TaiESM1",
+   "doi": "10.22033/ESGF/CMIP6.9688"
+  },
+  "10.22033/ESGF/CMIP6.1569": {
+   "source": "UKESM1-0-LL",
+   "doi": "10.22033/ESGF/CMIP6.1569"
+  },
+  "10.22033/ESGF/CMIP6.1567": {
+   "source": "UKESM1-0-LL",
+   "doi": "10.22033/ESGF/CMIP6.1567"
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "design_sha256": "0a91122539c33c49cdee26c00acfa94d2e5f4f914b17dffc6df43a0df8ddf157",
+ "addendum_b1_sha256": "1505d697170035f863d23a1ffe6c829700080662ab0a31b16bdf744e20d60f83",
+ "script_sha256": "91ce149dad249af046aa93e16136c221f8c9c8b5e95170b9bf73fd9412db41d7",
+ "lib_sha256": "939e62bde4416bc2ca656a753d5a03ec460f9d4aacdc496ffaefc9f96ca5a1e6",
+ "neutral_years": [
+  2003,
+  2004,
+  2005,
+  2006,
+  2009,
+  2010,
+  2012,
+  2013,
+  2014,
+  2016,
+  2017,
+  2018,
+  2020,
+  2024,
+  2025
+ ],
+ "groups": {
+  "slow": [
+   2,
+   3,
+   7,
+   12,
+   15,
+   16
+  ],
+  "fast": [
+   4,
+   5,
+   8,
+   9,
+   10,
+   11,
+   14
+  ],
+  "other": [
+   1,
+   6,
+   13
+  ]
+ },
+ "events": {
+  "2009": {
+   "fire_anomaly_PgC": {
+    "slow": -0.03491928642248804,
+    "fast": 0.09171526724523028,
+    "other": 0.0010092526271410945
+   },
+   "total_PgC": 0.05780523344988334,
+   "L_tropical_by_product": {
+    "CAMS_surface": 0.2408501944608098,
+    "Jena_r57_v2025": 0.9851055007178089,
+    "CT2026": 0.5854973422103759
+   },
+   "L_median": 0.5854973422103759,
+   "share_of_L": {
+    "slow": -0.0596403841743506,
+    "fast": 0.15664506161374844,
+    "other": 0.0017237527045485008
+   },
+   "by_class_PgC": {
+    "Tundra": 1.0997563421994711e-05,
+    "Sparse boreal forest": 0.0,
+    "Boreal forest": 0.0,
+    "Temperate grassland": 0.0010134713794321217,
+    "Temperate shrubland": 9.756259387408152e-06,
+    "Temperate mosaic": 0.0009980295260432715,
+    "Temperate forest": -0.0009227423438703042,
+    "Tropical grassland": 0.02298398833233919,
+    "Tropical shrubland": 0.005454373782762593,
+    "Open savanna": 0.007176790968446121,
+    "Woody savanna": 0.05657084221624044,
+    "Tropical forest": -0.03683446309839107,
+    "Other": 2.2553767582840942e-07,
+    "Cropland": -0.0014939556933775888,
+    "Peat": -0.009923799971651694,
+    "Deforestation": 0.012761718991425034
+   }
+  },
+  "2015": {
+   "fire_anomaly_PgC": {
+    "slow": 0.2524949610894649,
+    "fast": 0.33370142977228007,
+    "other": -0.002564118577385904
+   },
+   "total_PgC": 0.5836322722843591,
+   "L_tropical_by_product": {
+    "CAMS_surface": 2.452708122219625,
+    "Jena_r57_v2025": 1.9018042855140074,
+    "CT2026": 3.177850960871905
+   },
+   "L_median": 2.452708122219625,
+   "share_of_L": {
+    "slow": 0.10294537650120585,
+    "fast": 0.13605427680089818,
+    "other": -0.0010454234460908689
+   },
+   "by_class_PgC": {
+    "Tundra": -7.842870072814884e-07,
+    "Sparse boreal forest": 0.0,
+    "Boreal forest": 0.0,
+    "Temperate grassland": -0.0030882503265757923,
+    "Temperate shrubland": 0.0006908823537667026,
+    "Temperate mosaic": -0.002709589015382772,
+    "Temperate forest": -0.0007525394142700054,
+    "Tropical grassland": -0.02170682809311355,
+    "Tropical shrubland": -0.004568736020689548,
+    "Open savanna": 0.15127782561061853,
+    "Woody savanna": 0.21664435700568807,
+    "Tropical forest": 0.06508328673201458,
+    "Other": 0.00014625472500414926,
+    "Cropland": -0.005547820757414334,
+    "Peat": 0.1664497353993605,
+    "Deforestation": 0.021714478372359843
+   }
+  },
+  "2023": {
+   "fire_anomaly_PgC": {
+    "slow": 0.28710462704838097,
+    "fast": 0.09327982619977575,
+    "other": -0.002842924552909189
+   },
+   "total_PgC": 0.37754152869524754,
+   "L_tropical_by_product": {
+    "CAMS_surface": 2.568150077058964,
+    "Jena_r57_v2025": 2.2387550087725234,
+    "CT2026": 3.0496767688227524
+   },
+   "L_median": 2.568150077058964,
+   "share_of_L": {
+    "slow": 0.11179433383315829,
+    "fast": 0.036321797169501666,
+    "other": -0.00110699315367305
+   },
+   "by_class_PgC": {
+    "Tundra": -2.6370498112685135e-06,
+    "Sparse boreal forest": 0.0,
+    "Boreal forest": 0.0,
+    "Temperate grassland": 0.003742121404632692,
+    "Temperate shrubland": -0.0005632031306514137,
+    "Temperate mosaic": -0.002739252459689665,
+    "Temperate forest": 0.000639560364244967,
+    "Tropical grassland": 0.06591677337181262,
+    "Tropical shrubland": 0.01057217865422973,
+    "Open savanna": 0.02769024338168319,
+    "Woody savanna": -0.011145884604783423,
+    "Tropical forest": 0.2281759801934343,
+    "Other": -0.00010103504340825527,
+    "Cropland": -0.00293240287714765,
+    "Peat": -0.018513732739128638,
+    "Deforestation": 0.07680281922983033
+   }
+  },
+  "1997": {
+   "total_PgC": 1.4784630935567198,
+   "note": "total only (no ecosystem partition before 2002)"
+  }
+ },
+ "check_total_2015_classes_vs_gfed_monthly": {
+  "classes": 0.5836322722843591,
+  "gfed_monthly": 0.5836322825751297
+ }
+}

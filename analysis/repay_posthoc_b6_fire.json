@@ -1,0 +1,168 @@
+{
+ "label": "post hoc, not pre-specified (addendum B6 part 1, B6a); GFED4.1s, 2017-2025 beta",
+ "docs_sha256": {
+  "ADDENDUM_B6_REPAY_FIRE4_CLIMATE_20261121.md": "4107c5eec254e5e2315247fa055c9a9c708ae06da0d509753e70b0fc0178ac43",
+  "ADDENDUM_B6a_14a_FIRE4_LOCAL_20261121.md": "59c4ac5d5293444e828d974b4c69b68de3dbf7077c043419e4353188180eafea",
+  "ADDENDUM_B6b_14b_GFED41S_BETA_CLASSES_20261121.md": "4ef198ab2c24b68ac4edcae35bfd0d5ec99048ac82215bd79ae40a0fcb340758"
+ },
+ "design_sha256": "0a91122539c33c49cdee26c00acfa94d2e5f4f914b17dffc6df43a0df8ddf157",
+ "script_sha256": "a6759da1088d86fa6f3235dd4c4fa148a25f7330f9dc4ae75934b81234c31372",
+ "lib_sha256": "939e62bde4416bc2ca656a753d5a03ec460f9d4aacdc496ffaefc9f96ca5a1e6",
+ "neutral_years": [
+  2003,
+  2004,
+  2005,
+  2006,
+  2009,
+  2010,
+  2012,
+  2013,
+  2014,
+  2016,
+  2017,
+  2018,
+  2020,
+  2024,
+  2025
+ ],
+ "groups": {
+  "slow": [
+   "BORF",
+   "TEMF",
+   "DEFO",
+   "PEAT"
+  ],
+  "fast": [
+   "SAVA",
+   "AGRI"
+  ]
+ },
+ "npz_sha256": "00b67950a74346411fc40968e5c59234d6ef0d542427fbb3c9f0e0fc88c3b76b",
+ "beta_class_method": {
+  "EF_gC_per_kgDM": {
+   "SAVA": 488.2730017562087,
+   "BORF": 464.98900006691787,
+   "TEMF": 489.416001333521,
+   "DEFO": 491.75100005328926,
+   "PEAT": 570.0550007891796,
+   "AGRI": 480.35200176270945
+  },
+  "EF_max_rel_dev_between_years": {
+   "SAVA": 8.60637117128249e-10,
+   "BORF": 2.06993444606951e-09,
+   "TEMF": 2.910031771108379e-09,
+   "DEFO": 3.2643651115549233e-09,
+   "PEAT": 9.993096461435869e-09,
+   "AGRI": 3.614711752142341e-09
+  },
+  "check_2016_DM_EF_vs_C_partition_max_rel_diff_of_tropical_class_totals": 1.327282026193456e-09
+ },
+ "events": {
+  "1997": {
+   "fire_anomaly_PgC": {
+    "slow": 1.040744344369085,
+    "fast": 0.6621102029036211
+   },
+   "total_PgC": 1.7028545324482203,
+   "classes_PgC": {
+    "SAVA": 0.6052216720869313,
+    "BORF": -4.620738075697361e-06,
+    "TEMF": 0.004935244490398,
+    "DEFO": 0.5678240687519721,
+    "PEAT": 0.4679896518647904,
+    "AGRI": 0.05688853081668977
+   },
+   "sum_classes_minus_total": 1.4824485639053364e-08,
+   "L_median": 2.7504940532813613,
+   "L_source": "median of CAMS and Jena tropical L (repay_products.json)",
+   "share_of_L": {
+    "slow": 0.37838450991285316,
+    "fast": 0.2407240990445765
+   },
+   "gfed51": {
+    "total": 1.4784630935567198
+   }
+  },
+  "2009": {
+   "fire_anomaly_PgC": {
+    "slow": 0.10470568872621046,
+    "fast": 0.15886471963523027
+   },
+   "total_PgC": 0.26357039691740314,
+   "classes_PgC": {
+    "SAVA": 0.1548181829121347,
+    "BORF": 3.817566257434064e-06,
+    "TEMF": 0.0005529805862036184,
+    "DEFO": 0.07618595908947928,
+    "PEAT": 0.027962931484270117,
+    "AGRI": 0.004046536723095584
+   },
+   "sum_classes_minus_total": 1.1444037606445079e-08,
+   "L_median": 0.5854973422103759,
+   "L_source": "repay_fire.json L_median",
+   "share_of_L": {
+    "slow": 0.17883204786365794,
+    "fast": 0.27133294753394177
+   },
+   "gfed51": {
+    "slow": -0.03491928642248804,
+    "fast": 0.09171526724523028,
+    "total": 0.05780523344988334
+   }
+  },
+  "2015": {
+   "fire_anomaly_PgC": {
+    "slow": 0.28360234008260965,
+    "fast": 0.033394502314132095
+   },
+   "total_PgC": 0.3169968298104421,
+   "classes_PgC": {
+    "SAVA": 0.031753667272030134,
+    "BORF": 1.2119005574553028e-05,
+    "TEMF": -0.0019624509963605745,
+    "DEFO": 0.15215137746810647,
+    "PEAT": 0.13340129460528918,
+    "AGRI": 0.0016408350421019628
+   },
+   "sum_classes_minus_total": 1.2586299613648322e-08,
+   "L_median": 2.452708122219625,
+   "L_source": "repay_fire.json L_median",
+   "share_of_L": {
+    "slow": 0.11562824679928009,
+    "fast": 0.013615359288618126
+   },
+   "gfed51": {
+    "slow": 0.2524949610894649,
+    "fast": 0.33370142977228007,
+    "total": 0.5836322722843591
+   }
+  },
+  "2023": {
+   "fire_anomaly_PgC": {
+    "slow": 0.02143869764512385,
+    "fast": -0.010357632059448025
+   },
+   "total_PgC": 0.011081056594089922,
+   "classes_PgC": {
+    "SAVA": -0.010219849451541384,
+    "BORF": -1.279826101050157e-06,
+    "TEMF": -0.002525296624236603,
+    "DEFO": 0.0704773856046591,
+    "PEAT": -0.046512111509197596,
+    "AGRI": -0.00013778260790664205
+   },
+   "sum_classes_minus_total": 8.991585909862154e-09,
+   "L_median": 2.568150077058964,
+   "L_source": "repay_fire.json L_median",
+   "share_of_L": {
+    "slow": 0.008347914647447462,
+    "fast": -0.004033110117656966
+   },
+   "gfed51": {
+    "slow": 0.28710462704838097,
+    "fast": 0.09327982619977575,
+    "total": 0.37754152869524754
+   }
+  }
+ }
+}

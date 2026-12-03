@@ -1,0 +1,2380 @@
+{
+ "design_sha256": "c0d4abc099ac68889eca941d406110e2dc2d39dfd46b37deda5a27c60d3fa899",
+ "inventory_sha256": "201ebdc405055febc408284cec9a8825d43fc26d5c5fbba45eef6ee2dbc8f54c",
+ "script_sha256": "83b0cc09865c8bdee1cb840667a838f6a9e0e1314a724346e1aea790a290a542",
+ "models": {
+  "ACCESS-ESM1-5": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1",
+    "r5i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 3.23
+  },
+  "CESM2": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1",
+    "r5i1p1f1"
+   ],
+   "ssp_member": "r4i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 5.31
+  },
+  "CESM2-FV2": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": null,
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.76
+  },
+  "CESM2-WACCM": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 3.32
+  },
+  "CESM2-WACCM-FV2": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": null,
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.76
+  },
+  "CMCC-CM2-SR5": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p2f1",
+    "r3i1p2f1",
+    "r4i1p2f1",
+    "r5i1p2f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 3.8
+  },
+  "CMCC-ESM2": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 2.33
+  },
+  "CNRM-ESM2-1": {
+   "grid": "gr",
+   "piControl_member": "r1i1p1f2",
+   "historical_members": [
+    "r1i1p1f2",
+    "r2i1p1f2",
+    "r3i1p1f2",
+    "r4i1p1f2",
+    "r5i1p1f2"
+   ],
+   "ssp_member": "r1i1p1f2",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f2"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f2"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 2.29
+  },
+  "CanESM5": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r1i1p2f1",
+    "r2i1p1f1",
+    "r2i1p2f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [
+    [
+     "historical",
+     "Omon",
+     "tos",
+     "r1i1p1f1"
+    ]
+   ],
+   "estimate_GB": 1.02
+  },
+  "CanESM5-CanOE": {
+   "grid": "gn",
+   "piControl_member": "r1i1p2f1",
+   "historical_members": [
+    "r1i1p2f1",
+    "r2i1p2f1",
+    "r3i1p2f1"
+   ],
+   "ssp_member": "r1i1p2f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p2f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p2f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p2f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p2f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p2f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p2f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.6
+  },
+  "EC-Earth3-Veg": {
+   "grid": "gr",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1",
+    "r6i1p1f1",
+    "r12i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [
+    "no historical ts for the SSP member r1i1p1f1"
+   ],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r6i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r12i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r6i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r12i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r2i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 10.79
+  },
+  "EC-Earth3-Veg-LR": {
+   "grid": "gr",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 3.56
+  },
+  "GISS-E2-1-G": {
+   "grid": "gn",
+   "piControl_member": "r102i1p1f1",
+   "historical_members": [
+    "r8i1p5f1",
+    "r9i1p5f1",
+    "r10i1p5f1",
+    "r11i1p1f2",
+    "r102i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f2",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r102i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r102i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r8i1p5f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r9i1p5f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r10i1p5f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r11i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r102i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r8i1p5f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r9i1p5f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r10i1p5f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r11i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r102i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r8i1p5f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r8i1p5f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 1.65
+  },
+  "INM-CM4-8": {
+   "grid": "gr1",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.96
+  },
+  "INM-CM5-0": {
+   "grid": "gr1",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1",
+    "r5i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 2.27
+  },
+  "IPSL-CM6A-LR": {
+   "grid": "gr",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1",
+    "r5i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 2.92
+  },
+  "IPSL-CM6A-MR1": {
+   "grid": "gr",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [],
+   "ssp_member": null,
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 1.32
+  },
+  "MIROC-ES2L": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f2",
+   "historical_members": [
+    "r1i1p1f2",
+    "r2i1p1f2",
+    "r3i1p1f2",
+    "r4i1p1f2",
+    "r5i1p1f2"
+   ],
+   "ssp_member": "r2i1p1f2",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f2"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f2"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r2i1p1f2"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r2i1p1f2"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.58
+  },
+  "MPI-ESM-1-2-HAM": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": null,
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 1.14
+  },
+  "MPI-ESM1-2-LR": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r1i2000p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i2000p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i2000p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [
+    [
+     "historical",
+     "Omon",
+     "tos",
+     "r1i1p1f1"
+    ]
+   ],
+   "estimate_GB": 1.43
+  },
+  "MRI-ESM2-0": {
+   "grid": "gn",
+   "piControl_member": "r1i2p1f1",
+   "historical_members": [],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i2p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i2p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 1.25
+  },
+  "NorCPM1": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1",
+    "r4i1p1f1",
+    "r5i1p1f1"
+   ],
+   "ssp_member": null,
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.93
+  },
+  "NorESM2-LM": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1",
+    "r3i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 0.82
+  },
+  "SAM0-UNICON": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1"
+   ],
+   "ssp_member": null,
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 3.04
+  },
+  "TaiESM1": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f1",
+   "historical_members": [
+    "r1i1p1f1",
+    "r2i1p1f1"
+   ],
+   "ssp_member": "r1i1p1f1",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f1"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f1"
+    ]
+   ],
+   "datasets_ocean_grid": [],
+   "estimate_GB": 2.63
+  },
+  "UKESM1-0-LL": {
+   "grid": "gn",
+   "piControl_member": "r1i1p1f2",
+   "historical_members": [
+    "r1i1p1f2",
+    "r2i1p1f2",
+    "r3i1p1f2",
+    "r4i1p1f2",
+    "r5i1p1f3"
+   ],
+   "ssp_member": "r1i1p1f2",
+   "notes": [],
+   "datasets": [
+    [
+     "piControl",
+     "Lmon",
+     "nbp",
+     "r1i1p1f2"
+    ],
+    [
+     "piControl",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r2i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r3i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r4i1p1f2"
+    ],
+    [
+     "historical",
+     "Lmon",
+     "nbp",
+     "r5i1p1f3"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r2i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r3i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r4i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "ts",
+     "r5i1p1f3"
+    ],
+    [
+     "historical",
+     "Amon",
+     "tas",
+     "r1i1p1f2"
+    ],
+    [
+     "historical",
+     "Amon",
+     "pr",
+     "r1i1p1f2"
+    ],
+    [
+     "ssp245",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ],
+    [
+     "ssp585",
+     "Amon",
+     "ts",
+     "r1i1p1f2"
+    ]
+   ],
+   "datasets_ocean_grid": [
+    [
+     "historical",
+     "Omon",
+     "tos",
+     "r1i1p1f2"
+    ]
+   ],
+   "estimate_GB": 3.45
+  }
+ },
+ "excluded": {
+  "IPSL-CM5A2-INCA": "no sftlf on the index (design 4.3)",
+  "UKESM1-1-LL": "no areacella or sftlf on the index (design 4.3)"
+ },
+ "estimate_GB_without_tos": 62.2
+}

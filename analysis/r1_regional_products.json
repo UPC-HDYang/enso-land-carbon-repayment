@@ -1,0 +1,32 @@
+{
+ "products": {
+  "CAMS_surface": {
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 1.8204304553093567
+    }
+   }
+  },
+  "CAMS_satellite": {
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 2.0346133290594937
+    }
+   }
+  },
+  "MIP_LNLGOGIS_EnsMean": {
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 2.137541967574463
+    }
+   }
+  },
+  "Jena_r57_v2025": {
+   "2015": {
+    "event_Jul_y0_Jun_y1": {
+     "tropical_land": 2.033838410733802
+    }
+   }
+  }
+ }
+}
